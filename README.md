@@ -1,6 +1,6 @@
 # Frogicornz Starter
 
-Free, open-source UI components for business apps, for **React + Tailwind** and **React Native**, with design tokens in five tested styles. MIT licensed.
+Free, open-source UI components for business apps, for **React + Tailwind** and **React Native**, with design tokens in the Ledger style. MIT licensed.
 
 [Live demo](https://frogicornz.com/demo/web/) · [Website](https://frogicornz.com) · [Free MCP server](https://www.npmjs.com/package/@frogicornz/mcp)
 
@@ -10,7 +10,13 @@ Free, open-source UI components for business apps, for **React + Tailwind** and 
 
 Button · Input · Textarea · Select · Checkbox · Switch · RadioGroup · Badge · Card · Alert · Avatar · Skeleton · Progress · Tabs · EmptyState
 
-All five styles are included: Ledger, Linen, Night shift, Mint and Studio. Every style passes 4.5:1 text contrast, and the components support keyboard use and screen readers.
+The Starter uses the Ledger style, which passes 4.5:1 text contrast, and the components support keyboard use and screen readers. The full kit adds four more tested styles: Linen, Night shift, Mint and Studio.
+
+## Preview the other styles
+
+![The same invoice dashboard in five styles: Ledger, Linen, Night shift, Mint and Studio](https://frogicornz.com/styles.jpg)
+
+The Starter includes **Ledger**. Try the other four in the live demo: [Linen](https://frogicornz.com/demo/web/?theme=linen) · [Night shift](https://frogicornz.com/demo/web/?theme=night) · [Mint](https://frogicornz.com/demo/web/?theme=mint) · [Studio](https://frogicornz.com/demo/web/?theme=studio). They come with the [full kit](https://frogicornz.com).
 
 ## Web (React + Tailwind)
 
@@ -24,7 +30,7 @@ All five styles are included: Ledger, Linen, Night shift, Mint and Studio. Every
    };
    ```
 4. In your global CSS, before the Tailwind directives: `@import './packages/tokens/dist/tokens.css';`
-5. Pick a style: `<html data-theme="ledger">` (also `linen`, `night`, `mint`, `studio`).
+5. Set the style: `<html data-theme="ledger">`.
 
 ```tsx
 import { Button, Card, Badge } from "./components";
@@ -53,7 +59,7 @@ Copy `AGENTS.md` into your project root too.
 
 ## Want the full kit?
 
-The full Frogicornz kit adds 35 more components on each platform, the ones business apps need most: invoice line items with tax, sortable data tables with bulk actions, dialogs, toasts, kanban, calendar, date picker, pricing tables, settings pages, sign-in, command palette and more. **$99 once, lifetime updates:** [frogicornz.com](https://frogicornz.com)
+The full Frogicornz kit adds four more styles and 35 more components on each platform, the ones business apps need most: invoice line items with tax, sortable data tables with bulk actions, dialogs, toasts, kanban, calendar, date picker, pricing tables, settings pages, sign-in, command palette and more. **$99 once, lifetime updates:** [frogicornz.com](https://frogicornz.com)
 
 ## License
 
