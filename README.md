@@ -1,0 +1,60 @@
+# Frogicornz Starter
+
+Free, open-source UI components for business apps, for **React + Tailwind** and **React Native**, with design tokens in five tested styles. MIT licensed.
+
+[Live demo](https://frogicornz.com/demo/web/) · [Website](https://frogicornz.com) · [Free MCP server](https://www.npmjs.com/package/@frogicornz/mcp)
+
+## What's included
+
+15 components on each platform, sharing one set of design tokens:
+
+Button · Input · Textarea · Select · Checkbox · Switch · RadioGroup · Badge · Card · Alert · Avatar · Skeleton · Progress · Tabs · EmptyState
+
+All five styles are included: Ledger, Linen, Night shift, Mint and Studio. Every style passes 4.5:1 text contrast, and the components support keyboard use and screen readers.
+
+## Web (React + Tailwind)
+
+1. Install `react`, `react-dom` and `tailwindcss@3`.
+2. Copy `web/src/components` and `packages/tokens` into your app.
+3. Tailwind config:
+   ```js
+   module.exports = {
+     presets: [require('./packages/tokens/dist/tailwind-preset.cjs')],
+     content: ['./src/**/*.{ts,tsx}'],
+   };
+   ```
+4. In your global CSS, before the Tailwind directives: `@import './packages/tokens/dist/tokens.css';`
+5. Pick a style: `<html data-theme="ledger">` (also `linen`, `night`, `mint`, `studio`).
+
+```tsx
+import { Button, Card, Badge } from "./components";
+
+<Card>
+  <Badge tone="success">Paid</Badge>
+  <Button>Send invoice</Button>
+</Card>
+```
+
+## React Native (Expo)
+
+1. Copy `mobile/src` and `packages/tokens` into your app (keep `packages/tokens` two folders above `theme.tsx`, or fix the import path at the top of `theme.tsx`).
+2. Wrap your app: `<ThemeProvider theme="ledger">…</ThemeProvider>`.
+3. Import components from `./src`.
+
+## Use it with your AI coding agent
+
+Add the free MCP server so Claude Code, Cursor and others use the components and tokens correctly:
+
+```
+claude mcp add frogicornz -- npx -y @frogicornz/mcp
+```
+
+Copy `AGENTS.md` into your project root too.
+
+## Want the full kit?
+
+The full Frogicornz kit adds 35 more components on each platform, the ones business apps need most: invoice line items with tax, sortable data tables with bulk actions, dialogs, toasts, kanban, calendar, date picker, pricing tables, settings pages, sign-in, command palette and more. **$99 once, lifetime updates:** [frogicornz.com](https://frogicornz.com)
+
+## License
+
+MIT, Copyright (c) 2026 Band Hollow. The full kit is sold separately under its own license.
