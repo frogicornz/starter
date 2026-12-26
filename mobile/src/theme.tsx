@@ -2,7 +2,8 @@ import { createContext, useContext, type ReactNode } from "react";
 // @ts-ignore generated JS module with its own .d.ts
 import { getTheme, tokens } from "../../packages/tokens/dist/native.js";
 
-export type ThemeName = "ledger" | "linen" | "night" | "mint" | "studio";
+// The full kit adds "linen" | "night" | "mint" | "studio": https://frogicornz.com
+export type ThemeName = "ledger";
 
 export interface Theme {
   name: ThemeName;
@@ -30,7 +31,7 @@ export const touch = { sm: 36, md: 44, lg: 52 };
 
 const ThemeContext = createContext<Theme>({ name: "ledger", ...getTheme("ledger") });
 
-/** Wrap your app once: <ThemeProvider theme="mint">…</ThemeProvider> */
+/** Wrap your app once: <ThemeProvider theme="ledger">…</ThemeProvider> */
 export function ThemeProvider({ theme = "ledger", children }: { theme?: ThemeName; children: ReactNode }) {
   return <ThemeContext.Provider value={{ name: theme, ...getTheme(theme) }}>{children}</ThemeContext.Provider>;
 }
