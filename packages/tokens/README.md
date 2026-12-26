@@ -2,9 +2,9 @@
 
 One source of truth (`src/tokens.json`) for both Frogicornz kits. Run `npm run build` after any change; the build also checks that every theme's text colors pass 4.5:1 contrast and fails if one doesn't.
 
-## Themes
+## Style
 
-`ledger` (default), `linen`, `night`, `mint`, `studio`. Change the default with `defaultTheme`.
+The Starter includes the `ledger` style. The full kit adds four more tested styles (Linen, Night shift, Mint, Studio): https://frogicornz.com
 
 ## Web (React + Tailwind)
 
@@ -15,13 +15,13 @@ module.exports = { presets: [require('@frogicornz/tokens/tailwind-preset')] };
 ```css
 @import '@frogicornz/tokens/tokens.css';
 ```
-Pick a theme with `<html data-theme="night">`. Classes: `bg-accent`, `text-on-accent`, `text-muted`, `border-border`, `rounded-button`, `rounded-card`, `h-control-md`, `shadow-md`, `duration-base`, `ease-standard`, `font-heading`, `max-w-page`.
+Pick a theme with `<html data-theme="ledger">`. Classes: `bg-accent`, `text-on-accent`, `text-muted`, `border-border`, `rounded-button`, `rounded-card`, `h-control-md`, `shadow-md`, `duration-base`, `ease-standard`, `font-heading`, `max-w-page`.
 
 ## Mobile (React Native)
 
 ```js
 import { getTheme, tokens } from '@frogicornz/tokens/native';
-const theme = getTheme('night');
+const theme = getTheme('ledger');
 // theme.color.accent, theme.buttonRadius, tokens.space[4], tokens.fontSize.base
 ```
 
