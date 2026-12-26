@@ -1,0 +1,14 @@
+{
+  "name": "@frogicornz/tokens",
+  "version": "0.1.0",
+  "description": "Shared design tokens for the Frogicornz web (React + Tailwind) and mobile (React Native) kits",
+  "type": "module",
+  "files": ["dist", "src"],
+  "exports": {
+    "./tokens.css": "./dist/tokens.css",
+    "./tailwind-preset": "./dist/tailwind-preset.cjs",
+    "./native": { "types": "./dist/native.d.ts", "default": "./dist/native.js" }
+  },
+  "scripts": { "build": "node build.mjs" },
+  "license": "MIT"
+}
