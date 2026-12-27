@@ -7,10 +7,12 @@ export interface SwitchProps {
   checked: boolean;
   onChange: (checked: boolean) => void;
   disabled?: boolean;
+  /** Hide the visible label (e.g. inside a SettingsRow that already shows it). It is still read aloud. */
+  hideLabel?: boolean;
 }
 
 /** On/off setting that takes effect right away. Uses the phone's own switch, themed. The whole row is tappable. */
-export function Switch({ label, description, checked, onChange, disabled }: SwitchProps) {
+export function Switch({ label, description, checked, onChange, disabled, hideLabel }: SwitchProps) {
   const th = useTheme();
   const c = th.color;
   return (
@@ -24,10 +26,12 @@ export function Switch({ label, description, checked, onChange, disabled }: Swit
       onPress={() => onChange(!checked)}
       style={{ flexDirection: "row", alignItems: "center", gap: 12, minHeight: 44, opacity: disabled ? 0.5 : 1 }}
     >
-      <View style={{ flex: 1 }}>
-        <Text style={{ color: c.text, fontFamily: th.font.body, fontWeight: t.fontWeight.medium, ...t.fontSize.md }}>{label}</Text>
-        {description && <Text style={{ color: c.muted, fontFamily: th.font.body, ...t.fontSize.sm }}>{description}</Text>}
-      </View>
+      {!hideLabel && (
+        <View style={{ flex: 1 }}>
+          <Text style={{ color: c.text, fontFamily: th.font.body, fontWeight: t.fontWeight.medium, ...t.fontSize.md }}>{label}</Text>
+          {description && <Text style={{ color: c.muted, fontFamily: th.font.body, ...t.fontSize.sm }}>{description}</Text>}
+        </View>
+      )}
       <View accessible={false} importantForAccessibility="no-hide-descendants" aria-hidden pointerEvents="none">
         <RNSwitch
           value={checked}
