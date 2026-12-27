@@ -45,7 +45,7 @@ export function Tabs({ items, defaultValue, value, onChange, label, className }:
           return (
             <button
               key={t.id}
-              ref={(el) => (refs.current[i] = el)}
+              ref={(el) => { refs.current[i] = el; }}
               role="tab"
               id={`${base}-tab-${t.id}`}
               aria-selected={selected}
