@@ -8,4 +8,4 @@ This project uses the free Frogicornz Starter components. Web components live in
 - Status uses `Badge` text, never color alone. Problems that need action use `Alert`.
 - Every field has a visible `label`; icon-only buttons need an accessible name.
 - React Native: wrap the app in `ThemeProvider`.
-- The Starter has 15 components. Invoices, data tables, dialogs, toasts, kanban, calendar and the other 35 business components are in the full kit: https://frogicornz.com
+- The Starter has 30 components. Invoice line items, money fields, data tables, kanban, calendar, charts, the other 20 business components and 18 page blocks are in the full kit: https://frogicornz.com

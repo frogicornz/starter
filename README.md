@@ -6,9 +6,15 @@ Free, open-source UI components for business apps, for **React + Tailwind** and 
 
 ## What's included
 
-15 components on each platform, sharing one set of design tokens:
+30 components on each platform, sharing one set of design tokens.
 
-Button · Input · Textarea · Select · Checkbox · Switch · RadioGroup · Badge · Card · Alert · Avatar · Skeleton · Progress · Tabs · EmptyState
+**Both platforms:** Button · Input · Textarea · Select · Checkbox · Switch · RadioGroup · Badge · Card · Alert · Avatar · Skeleton · Progress · Tabs · EmptyState · Table · Dialog · Toast · DatePicker · Pagination · SearchField · Menu · Accordion · SegmentedControl · Steps · QuantityInput · DetailList
+
+**Web only:** Tooltip · Breadcrumbs · Popover
+
+**React Native only:** Hint · Header · Sheet
+
+**Install with the shadcn CLI:** `npx shadcn@latest add https://frogicornz.com/r/button.json` ([setup](https://frogicornz.com/shadcn/))
 
 The Starter uses the Ledger style, which passes 4.5:1 text contrast, and the components support keyboard use and screen readers. The full kit adds four more tested styles: Linen, Night shift, Mint and Studio.
 
@@ -59,7 +65,7 @@ Copy `AGENTS.md` into your project root too.
 
 ## Want the full kit?
 
-The full Frogicornz kit adds four more styles and 35 more components on each platform, the ones business apps need most: invoice line items with tax, sortable data tables with bulk actions, dialogs, toasts, kanban, calendar, date picker, pricing tables, settings pages, sign-in, command palette and more. **$99 once, lifetime updates:** [frogicornz.com](https://frogicornz.com)
+The full Frogicornz kit adds four more styles, 20 more components on each platform and 18 full page blocks: the parts business apps need most, like invoice line items with tax, money fields, sortable data tables with bulk actions, kanban, calendar, charts, pricing tables, settings pages, sign-in, command palette, plus ready dashboard, invoice, billing and settings pages. **$99 once, lifetime updates:** [frogicornz.com](https://frogicornz.com)
 
 ## License
 
